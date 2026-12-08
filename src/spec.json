@@ -1,0 +1,269 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Gestione delle disponibilità e delle richieste di prenotazione delle sale dell’ufficio comunale, con calendario settimanale.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Panoramica delle prenotazioni e degli spazi disponibili per la settimana corrente.",
+      "metrics": [
+        {
+          "label": "Prenotazioni confermate",
+          "value": "18"
+        },
+        {
+          "label": "Sale disponibili oggi",
+          "value": "2"
+        },
+        {
+          "label": "Richieste da valutare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "11:00",
+          "Sala Vela",
+          "Ufficio Riva",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "14:00",
+          "Sala Lumo",
+          "Ufficio Bruma",
+          "Da valutare"
+        ],
+        [
+          "13/05/2025",
+          "09:30",
+          "Sala Corallo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "11:30",
+          "Sala Vela",
+          "Ufficio Selce",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Riva",
+          "Da valutare"
+        ],
+        [
+          "15/05/2025",
+          "09:00",
+          "Sala Corallo",
+          "Ufficio Bruma",
+          "Confermata"
+        ],
+        [
+          "15/05/2025",
+          "15:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "Annullata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-riunioni",
+      "title": "Sale riunioni",
+      "description": "Elenco degli spazi prenotabili e delle loro caratteristiche principali.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "56"
+        },
+        {
+          "label": "Sale con videoconferenza",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "12",
+          "Schermo, videoconferenza",
+          "Disponibile"
+        ],
+        [
+          "Sala Vela",
+          "16",
+          "Proiettore, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Sala Corallo",
+          "10",
+          "Schermo",
+          "Disponibile"
+        ],
+        [
+          "Sala Bruma",
+          "18",
+          "Proiettore, videoconferenza",
+          "Disponibile"
+        ],
+        [
+          "Sala Lumo",
+          "12",
+          "Allestimento standard",
+          "Riservata"
+        ],
+        [
+          "Sala Vela",
+          "16",
+          "Lavagna",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti da esaminare, con motivo e stato di lavorazione.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "4"
+        },
+        {
+          "label": "Approvate questa settimana",
+          "value": "7"
+        },
+        {
+          "label": "Rifiutate questa settimana",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Ora",
+        "Motivo",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Ufficio Nubi",
+          "Sala Lumo",
+          "16/05/2025",
+          "09:00",
+          "Riunione di coordinamento",
+          "Da valutare"
+        ],
+        [
+          "Ufficio Riva",
+          "Sala Vela",
+          "16/05/2025",
+          "11:00",
+          "Pianificazione attività",
+          "Da valutare"
+        ],
+        [
+          "Ufficio Bruma",
+          "Sala Corallo",
+          "19/05/2025",
+          "10:00",
+          "Incontro operativo",
+          "Approvata"
+        ],
+        [
+          "Ufficio Selce",
+          "Sala Bruma",
+          "19/05/2025",
+          "14:00",
+          "Revisione progetto",
+          "Da valutare"
+        ],
+        [
+          "Ufficio Nubi",
+          "Sala Vela",
+          "20/05/2025",
+          "09:30",
+          "Confronto interno",
+          "Approvata"
+        ],
+        [
+          "Ufficio Riva",
+          "Sala Lumo",
+          "20/05/2025",
+          "15:00",
+          "Riunione periodica",
+          "Rifiutata"
+        ],
+        [
+          "Ufficio Bruma",
+          "Sala Bruma",
+          "21/05/2025",
+          "11:00",
+          "Aggiornamento attività",
+          "Approvata"
+        ],
+        [
+          "Ufficio Selce",
+          "Sala Corallo",
+          "22/05/2025",
+          "09:00",
+          "Verifica organizzativa",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Ora",
+        "Motivo",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
